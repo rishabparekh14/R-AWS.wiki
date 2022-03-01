@@ -45,7 +45,7 @@ GitHub Wiki Link - https://github.com/rishabparekh14/R-AWS/wiki
 
 1. In AWS management Console click on S3.
 2. Click on Create bucket.
-![screenshot image](screenshot/S3_1.png)
+![screenshot image](https://github.com/rishabparekh14/R-AWS/blob/main/screenshot/S3_1.png)
 3. Click Upload. Upload file/files you want to add to S3 Bucket.
 ![screenshot image](screenshot/S3_2.png)
 4. Go to Permission. If you want to give public access to files click Block-Public Access. Deselect Block all Public Access.
